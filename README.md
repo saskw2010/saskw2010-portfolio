@@ -15,6 +15,7 @@ Below are the 5 specialized, evidence-backed CV variants tailored for different 
 | 3 | **Principal AI & Data Solutions Architect** | [AI Architect (.md)](./cvs/03-PRINCIPAL-AI-DATA-SOLUTIONS-ARCHITECT-ATS.md) | [Printable HTML](./cvs/03-PRINCIPAL-AI-DATA-SOLUTIONS-ARCHITECT-ATS.html) |
 | 4 | **AI & Cloud Technical Specialist** *(Multi-Cloud & GenAI)* | [AI & Cloud Specialist (.md)](./cvs/04-MICROSOFT-AI-CLOUD-TECHNICAL-SPECIALIST-ATS.md) | [Printable HTML](./cvs/04-MICROSOFT-AI-CLOUD-TECHNICAL-SPECIALIST-ATS.html) |
 | 5 | **Engineering & Platform Leadership** | [Engineering Leadership (.md)](./cvs/05-ENGINEERING-PLATFORM-LEADERSHIP-ATS.md) | [Printable HTML](./cvs/05-ENGINEERING-PLATFORM-LEADERSHIP-ATS.html) |
+| 15 | **AI & Enterprise Software Sales Engineer** | [Sales Engineer (.md)](./cvs/15-AI-ENTERPRISE-SALES-ENGINEER-ATS.md) | [Printable HTML](./cvs/15-AI-ENTERPRISE-SALES-ENGINEER-ATS.html) |
 
 ---
 
