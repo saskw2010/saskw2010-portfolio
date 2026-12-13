@@ -13,6 +13,15 @@ Principal-level technology architect with 20+ years of software and enterprise-p
 
 LLMs | Generative AI | RAG | Agentic RAG | AI Agents | DeepSeek Fine-tuning | Model Training & Evaluation | Python | Pandas | PyTorch | Hugging Face | OCR | Document Intelligence | Vision-Language Workflows | Google Vision | Azure Vision | Claude Vision | Tesseract OCR | OCR.Space | LLaVA | n8n | Power BI | Machine Learning | Data Science | MLOps Concepts | C# | .NET Core | Blazor | REST APIs | SAP Integration | Azure | SQL Server | Enterprise Architecture
 
+## Cloud Operations, Deployment & Enterprise Integration
+
+- 15 years of hands-on Microsoft Azure operations experience.
+- Operated more than seven projects on Google Cloud Platform (GCP), including their integrations.
+- Implemented automated deployment workflows through GitHub and GitLab.
+- Integrated projects with Netlify for deployment.
+- Set up servers and Nextcloud environments.
+- Delivered integrations with SAP, Oracle and Odoo.
+
 ## Professional Experience
 
 ### Product Development Engineering Manager — WytSky Clouding Solutions / wytskyai, Kuwait
@@ -87,6 +96,8 @@ LLMs | Generative AI | RAG | Agentic RAG | AI Agents | DeepSeek Fine-tuning | Mo
 - Postgraduate Data Science study covering Python, exploratory data analysis, machine learning and deep learning.
 
 ## Certifications / Learning
+
+AWS Certified DevOps Engineer – Professional — Amazon Web Services (AWS). Issued June 15, 2024; expires June 15, 2027.
 
 Project Management Professional (PMP) | Designing Database Solutions for Microsoft SQL Server | Advanced Windows Store App Development Using C# | Python 3 Tutorial Course | Unity Game Development
 

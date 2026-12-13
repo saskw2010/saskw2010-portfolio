@@ -28,11 +28,20 @@ SAP integration, SAP S/4HANA integration, Oracle integration, REST APIs, SOAP, X
 ### Product / Platform Engineering — Strong
 SKY ERP / SKY365, SaaS conversion, ERP modules, school management, insurance, CRM, call center, e-manufacturing, reporting, dashboards, workflow/platform thinking, metadata-driven and low-code/no-code enterprise solutions.
 
-### Cloud / DevOps / Platform Engineering — Moderate-to-Strong
-Azure, AWS/Azure DevOps exposure, Docker, CI/CD, deployment, Git/GitHub, repository governance, DevSecOps practices, platform modernization.
+### Cloud / DevOps / Platform Engineering — Hands-on Operations & Delivery
+15 years of Microsoft Azure operations; more than seven GCP projects and their integrations; automated deployment through GitHub and GitLab; server and Nextcloud setup; Docker, CI/CD, repository governance and platform modernization. AWS Certified DevOps Engineer – Professional; security-specific implementation details remain to be documented.
 
 ### AI / Data / Intelligent Automation — Combined Evidence
 LLMs, Generative AI, RAG, Agentic RAG, AI agents, DeepSeek fine-tuning, model training/evaluation, PyTorch, Hugging Face, OCR/document intelligence, vision workflows, n8n automation, Power BI, Python, Pandas, machine learning, data science, MLOps-oriented workflows.
+
+## Cloud Operations, Deployment & Enterprise Integration
+
+- 15 years of hands-on Microsoft Azure operations experience.
+- Operated more than seven projects on Google Cloud Platform (GCP), including their integrations.
+- Implemented automated deployment workflows through GitHub and GitLab.
+- Integrated projects with Netlify for deployment.
+- Set up servers and Nextcloud environments.
+- Delivered integrations with SAP, Oracle and Odoo.
 
 ## Professional Experience Timeline
 
@@ -128,6 +137,8 @@ SAP/S4HANA, Oracle, SharePoint, Primavera, XML/SOAP/REST and hybrid enterprise i
 - Tanta University — Electrical, Electronics and Communications Engineering studies, 1995–1998.
 
 ## Certifications / Professional Learning
+
+AWS Certified DevOps Engineer – Professional — Amazon Web Services (AWS). Issued June 15, 2024; expires June 15, 2027.
 
 Documented profile certifications include:
 - Designing Database Solutions for Microsoft SQL Server

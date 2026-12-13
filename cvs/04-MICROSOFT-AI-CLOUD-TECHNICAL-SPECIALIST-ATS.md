@@ -23,6 +23,15 @@ Senior Technical Specialist and Enterprise Solutions Architect with 20+ years of
 - End-to-end modernization of legacy systems into AI-enabled, cloud-native SaaS platforms.
 - Technical engineering leadership, product development oversight, and release governance.
 
+## Cloud Operations, Deployment & Enterprise Integration
+
+- 15 years of hands-on Microsoft Azure operations experience.
+- Operated more than seven projects on Google Cloud Platform (GCP), including their integrations.
+- Implemented automated deployment workflows through GitHub and GitLab.
+- Integrated projects with Netlify for deployment.
+- Set up servers and Nextcloud environments.
+- Delivered integrations with SAP, Oracle and Odoo.
+
 ## Professional Experience
 
 ### Product Development Engineering Manager — WytSky Clouding Solutions / wytskyai, Kuwait
@@ -104,6 +113,8 @@ Senior Technical Specialist and Enterprise Solutions Architect with 20+ years of
 - **Postgraduate Data Science Studies** — Python, EDA, Machine Learning, Deep Learning & Neural Networks.
 
 ## Certifications
+
+AWS Certified DevOps Engineer – Professional — Amazon Web Services (AWS). Issued June 15, 2024; expires June 15, 2027.
 
 Project Management Professional (PMP) | Designing Database Solutions for Microsoft SQL Server | Advanced Windows Store App Development Using C# | Python 3 Tutorial Course | Unity Game Development
 
