@@ -43,6 +43,10 @@ LLMs, Generative AI, RAG, Agentic RAG, AI agents, DeepSeek fine-tuning, model tr
 - Set up servers and Nextcloud environments.
 - Delivered integrations with SAP, Oracle and Odoo.
 
+## Software Sales Engineering
+
+Product demonstrations, technical and commercial proposals, contract negotiation and deal closing. Confirmed by Mostafa on 13 December 2026. Sales figures and contract values have yet to be supplied.
+
 ## Professional Experience Timeline
 
 ### Product Development Engineering Manager — wytskyai / WytSky Clouding Solutions, Kuwait
