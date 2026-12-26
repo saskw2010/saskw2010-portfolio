@@ -1,6 +1,6 @@
 # Mostafa A. ElNagar
 **Engineering & Platform Leader | Enterprise Architecture | Product Engineering | Cloud & AI Modernization**  
-Alexandria, Egypt  
+Alexandria and Cairo, Egypt  
 Email: m.nagar@wytsky.com  
 Mobile: +965 90907209 | +965 50510300  
 LinkedIn: https://www.linkedin.com/in/mostafa-a-elnagar/

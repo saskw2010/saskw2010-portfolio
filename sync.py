@@ -10,7 +10,7 @@ master=next(C.glob('01-*.md'))
 facts=read(master)
 location=facts.splitlines()[1].strip()
 degree=facts.split('## Education\n')[1].strip().splitlines()[0].removeprefix('- ')
-assert location=='Alexandria, Egypt' and degree=='Bachelor of Engineering – Electrical Engineering, Computer Engineering and Automatic Control, Tanta University, Egypt, 2000.'
+assert location=='Alexandria and Cairo, Egypt' and degree=='Bachelor of Engineering – Electrical Engineering, Computer Engineering and Automatic Control, Tanta University, Egypt, 2000.'
 roles="""Master Career Facts|Career reference|Enterprise technology,ERP,AI,Cloud
 Principal Enterprise Solution Architect|Enterprise architecture|ERP,SAP S/4HANA,Oracle,.NET,Integration
 Principal AI & Data Solutions Architect|AI and data architecture|LLMs,RAG,PyTorch,OCR,Power BI
@@ -40,7 +40,7 @@ for p,key,meta in zip(paths,keys,roles):
  s=read(p)
  assert key[:2]==p.name[:2]
  if key!='01':
-  s=re.sub(r'^Alexandria, Egypt',location,s,count=1,flags=re.M)
+  s=re.sub(r'^Alexandria and Cairo, Egypt',location,s,count=1,flags=re.M)
   s=re.sub(r'^(?:- )?Bachelor of Engineering .*$',lambda m:'- '+degree,s,flags=re.M)
  assert location in s[:500] and degree in s
  put(p,s)
@@ -60,7 +60,7 @@ put(root/'cv-registry.json',json.dumps(out,ensure_ascii=False,indent=2)+'\n')
 cards=''
 for e in out:
  cards+=f"""<div class="card"><span class="card-tag">{e['language'].upper()} · {e['id']}</span><h3>{html.escape(e['job_title'])}</h3><p>{e['specialization']}</p><div class="card-actions"><a class="btn btn-primary" href="./{e['cv_file_path']}">View CV</a><a class="btn btn-secondary" download href="./{e['pdf_download_path']}">Download PDF</a></div></div>\n"""
-hub='<section id="cv-hub"><h2 class="section-title">CV Hub · Alexandria, Egypt</h2><a class="btn btn-secondary" href="./cv-registry.json">CV Registry</a><div class="grid">'+cards+'</div></section>'
+hub='<section id="cv-hub"><h2 class="section-title">CV Hub · Alexandria and Cairo, Egypt</h2><a class="btn btn-secondary" href="./cv-registry.json">CV Registry</a><div class="grid">'+cards+'</div></section>'
 idx=root/'index.html'
 s=re.sub(r'<section id="cv-hub">.*?</section>','',read(idx),flags=re.S)
 put(idx,s.replace('<main>','<main>'+hub,1))

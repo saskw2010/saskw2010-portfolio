@@ -33,7 +33,7 @@ if __name__=='__main__':
    l=Links();l.file=p;l.feed(s)
   guard(s,p)
   if any(str(p.as_posix()) in (e['source'],e['cv_file_path'],e['pdf_download_path']) for e in data):
-   assert degree in norm(s) and 'Alexandria, Egypt' in norm(s),(p,norm(s)[:230])
+   assert degree in norm(s) and 'Alexandria and Cairo, Egypt' in norm(s),(p,norm(s)[:230])
  for e in data:
   for k in ['source','cv_file_path','pdf_download_path']:
    assert Path(e[k]).is_file()

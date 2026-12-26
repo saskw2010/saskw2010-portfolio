@@ -1,7 +1,7 @@
 # Mostafa A. ElNagar
 **Sales & Business Development Manager | ERP Sales & B2B Contracts**
 
-Alexandria, Egypt | +201299993514 | saskw2010@gmail.com  
+Alexandria and Cairo, Egypt | +201299993514 | saskw2010@gmail.com  
 [LinkedIn](https://www.linkedin.com/in/mostafa-a-elnagar/)
 
 ## Professional Profile

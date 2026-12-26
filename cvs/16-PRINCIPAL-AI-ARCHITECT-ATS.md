@@ -1,6 +1,6 @@
 # Mostafa A. ElNagar
 **Principal AI Architect | Agentic AI, Enterprise RAG & Intelligent Automation**  
-Alexandria, Egypt  
+Alexandria and Cairo, Egypt  
 Email: m.nagar@wytsky.com  
 Mobile: +965 90907209 | +965 50510300  
 LinkedIn: https://www.linkedin.com/in/mostafa-a-elnagar/

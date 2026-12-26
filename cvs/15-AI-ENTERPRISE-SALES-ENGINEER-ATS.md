@@ -2,7 +2,7 @@
 **AI & Enterprise Software Sales Engineer | ERP, SaaS & Cloud Solutions**
 m.nagar@wytsky.com | https://www.linkedin.com/in/mostafa-a-elnagar/
 
-Alexandria, Egypt
+Alexandria and Cairo, Egypt
 
 ## Professional Summary
 

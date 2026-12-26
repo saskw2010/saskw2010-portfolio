@@ -3,7 +3,7 @@
 
 مبيعات أنظمة تخطيط موارد المؤسسات (ERP) وإدارة التعاقدات بين الشركات
 
-Alexandria, Egypt | +201299993514 | saskw2010@gmail.com  
+Alexandria and Cairo, Egypt | +201299993514 | saskw2010@gmail.com  
 [الملف المهني على لينكدإن](https://www.linkedin.com/in/mostafa-a-elnagar/)
 
 ## الملخص المهني

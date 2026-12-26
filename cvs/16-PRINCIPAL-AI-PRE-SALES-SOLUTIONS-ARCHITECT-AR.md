@@ -2,7 +2,7 @@
 ## كبير معماريي حلول الذكاء الاصطناعي لمرحلة ما قبل البيع
 Principal AI Pre-Sales Solutions Architect
 
-Alexandria, Egypt
+Alexandria and Cairo, Egypt
 
 [m.nagar@wytsky.com](mailto:m.nagar@wytsky.com) · [LinkedIn](https://www.linkedin.com/in/mostafa-a-elnagar/)
 
