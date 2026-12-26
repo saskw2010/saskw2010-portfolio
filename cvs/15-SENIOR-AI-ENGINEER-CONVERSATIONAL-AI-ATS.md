@@ -1,6 +1,6 @@
 # Mostafa A. ElNagar
 **Senior AI Engineer | Conversational AI, Agentic Systems & Cloud Engineering**  
-Kuwait  
+Alexandria, Egypt  
 Email: m.nagar@wytsky.com  
 Mobile: +965 90907209 | +965 50510300  
 LinkedIn: https://www.linkedin.com/in/mostafa-a-elnagar/
@@ -74,8 +74,7 @@ Python, PyTorch, Hugging Face, LLMs, RAG, AI agents, C#, .NET Core, Blazor, REST
 
 ## Education
 
-- Mansoura University | Master of Computer Applications, 2002–2004
-- Tanta University | Bachelor of Engineering, Computer Engineering and Automatic Control, 1999–2000
+- Bachelor of Engineering – Electrical Engineering, Computer Engineering and Automatic Control, Tanta University, Egypt, 2000.
 
 ## Languages
 

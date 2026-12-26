@@ -1,5 +1,5 @@
 # Mostafa A. ElNagar
-Kuwait  
+Alexandria, Egypt  
 Email: m.nagar@wytsky.com  
 Mobile: +965 90907209 | +965 50510300  
 LinkedIn: https://www.linkedin.com/in/mostafa-a-elnagar/
@@ -51,6 +51,7 @@ Product demonstrations, technical and commercial proposals, contract negotiation
 
 ### Product Development Engineering Manager — wytskyai / WytSky Clouding Solutions, Kuwait
 **Mar 2017 – Present**
+
 - Leads product development and engineering for SKY ERP / SKY365 and related enterprise platforms.
 - Works across .NET Core, Blazor, JavaScript, Angular, React, .NET microservices, MSSQL, system architecture, database structure, Xamarin/mobile solutions, SCSS, UI/UX auditing, reporting and cloud-oriented solutions.
 - Uses/has used CodeOnTime, Radzen, RedGate, Syncfusion, Stimulsoft Reporting, ad-hoc reporting, Power BI, Tableau and XML-based integration.
@@ -58,12 +59,14 @@ Product demonstrations, technical and commercial proposals, contract negotiation
 
 ### Senior Development Manager — iSecureMind, Kuwait
 **Dec 2022 – Present**
+
 - Leads software development teams and delivery of complex software projects.
 - Provides project management, technical oversight and strategic planning.
 - Aligns engineering delivery with business goals and high-performance team practices.
 
 ### Lead Software Development Engineer — Quantum IT Services, Kuwait
 **Feb 2021 – Jul 2024**
+
 - Worked with C#, Blazor, JavaScript, Angular, React, .NET microservices and MSSQL.
 - Delivered Oracle and SAP S/4HANA integrations, system architecture, database design and hybrid integration across multiple solutions.
 - Worked on Xamarin mobile applications, SCSS and UI/UX auditing.
@@ -71,10 +74,12 @@ Product demonstrations, technical and commercial proposals, contract negotiation
 
 ### Business Owner & CEO — Friends Gardens for Agricultural & Development, Egypt
 **Dec 2018 – Present**
+
 - Founded and leads an agricultural-development initiative focused on food-security objectives.
 
 ### Senior Director of Software Engineering — WytSky Clouding Solutions, Kuwait
 **Mar 2015 – Feb 2017**
+
 - Led 17 company product releases and supported debugging/feedback implementation for market distribution.
 - Supervised software engineering teams and managers.
 - Existing career evidence reports a 140% employee-productivity improvement following performance-management initiatives.
@@ -85,12 +90,14 @@ Product demonstrations, technical and commercial proposals, contract negotiation
 
 ### Senior Software Engineer Team Lead — WytSky Clouding Solutions, Kuwait
 **Oct 2013 – Feb 2015**
+
 - Led migration of desktop products to web-based and integrated solutions.
 - Converted ALSADEQ Desktop ERP into SKY SaaS web-based ERP.
 - Delivered School Management, Insurance Management, CRM, Call Center Management and E-Manufacturing ERP capabilities.
 
 ### Lead Software Engineer — SAS, Kuwait
 **Sep 2008 – Sep 2013**
+
 - Worked with VB.NET, C++, Java, ASP, MSSQL, MySQL and WordPress.
 - Delivered telecommunication billing, HRM, accounting, GPS, transportation and project-management solutions.
 - Implemented SharePoint integration, Primavera integration and document-management solutions.
@@ -98,16 +105,19 @@ Product demonstrations, technical and commercial proposals, contract negotiation
 
 ### Senior Software Engineer — SAS, Kuwait
 **Jun 2005 – Aug 2008**
+
 - Worked with VB6, MS Access, MSSQL, Sybase and FoxPro.
 - Built accounting, stock management, sales, purchasing, POS, hospital, HR and learning solutions.
 - Worked on multimedia programming with Flash ActionScript.
 
 ### Junior Software Engineer — SAS, Cairo, Egypt
 **Apr 2003 – May 2005**
+
 - Developed software using VB, C++ and MS Access.
 
 ### Junior Software Engineer — Afaq Information Technology, Cairo, Egypt
 **Sep 2001 – Mar 2003**
+
 - Developed software using C++, VB and FoxPro.
 
 ## AI / Data / Automation Evidence
@@ -136,8 +146,7 @@ SAP/S4HANA, Oracle, SharePoint, Primavera, XML/SOAP/REST and hybrid enterprise i
 
 ## Education
 
-- Mansoura University — Master of Computer Applications / Computer and Information Sciences and Support Services, 2002–2004.
-- Tanta University — Bachelor of Engineering, Computer Engineering and Automatic Control, 1999–2000.
+- Bachelor of Engineering – Electrical Engineering, Computer Engineering and Automatic Control, Tanta University, Egypt, 2000.
 - Tanta University — Electrical, Electronics and Communications Engineering studies, 1995–1998.
 
 ## Certifications / Professional Learning
@@ -145,6 +154,7 @@ SAP/S4HANA, Oracle, SharePoint, Primavera, XML/SOAP/REST and hybrid enterprise i
 AWS Certified DevOps Engineer – Professional — Amazon Web Services (AWS). Issued June 15, 2024; expires June 15, 2027.
 
 Documented profile certifications include:
+
 - Designing Database Solutions for Microsoft SQL Server
 - Advanced Windows Store App Development Using C#
 - Project Management Professional (PMP)

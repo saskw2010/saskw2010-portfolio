@@ -1,6 +1,6 @@
 # Mostafa A. ElNagar
 **Principal Enterprise Solution Architect | Full-Stack & Platform Engineering | .NET, ERP, SAP & Cloud**  
-Kuwait  
+Alexandria, Egypt  
 Email: m.nagar@wytsky.com  
 Mobile: +965 90907209 | +965 50510300  
 LinkedIn: https://www.linkedin.com/in/mostafa-a-elnagar/
@@ -26,6 +26,7 @@ C# | .NET | .NET Core | Blazor | Entity Framework | REST APIs | Microservices | 
 
 ### Product Development Engineering Manager — WytSky Clouding Solutions / wytskyai, Kuwait
 **Mar 2017 – Present**
+
 - Leads product development and engineering for SKY ERP / SKY365 and related enterprise platforms.
 - Architects enterprise solutions using .NET Core, Blazor, JavaScript frameworks, .NET microservices, MSSQL and structured database designs.
 - Oversees migration and modernization of business applications into cloud-oriented, web-based and modular enterprise platforms.
@@ -34,12 +35,14 @@ C# | .NET | .NET Core | Blazor | Entity Framework | REST APIs | Microservices | 
 
 ### Senior Development Manager — iSecureMind, Kuwait
 **Dec 2022 – Present**
+
 - Leads software development teams delivering complex business applications.
 - Provides technical oversight, project management and strategic planning.
 - Aligns engineering delivery with business objectives and operational priorities.
 
 ### Lead Software Development Engineer — Quantum IT Services, Kuwait
 **Feb 2021 – Jul 2024**
+
 - Delivered enterprise solutions using C#, Blazor, Angular, React, .NET microservices and MSSQL.
 - Designed system architecture and database structures for integrated multi-solution environments.
 - Implemented Oracle and SAP S/4HANA integrations.
@@ -48,6 +51,7 @@ C# | .NET | .NET Core | Blazor | Entity Framework | REST APIs | Microservices | 
 
 ### Senior Director of Software Engineering — WytSky Clouding Solutions, Kuwait
 **Mar 2015 – Feb 2017**
+
 - Led 17 product releases and supported debugging, quality feedback and market-readiness activities.
 - Supervised engineering teams and managers and communicated KPI progress with internal leadership.
 - Designed n-tier applications and complex IT systems across web, database, integration and mobile domains.
@@ -56,12 +60,14 @@ C# | .NET | .NET Core | Blazor | Entity Framework | REST APIs | Microservices | 
 
 ### Senior Software Engineer Team Lead — WytSky Clouding Solutions, Kuwait
 **Oct 2013 – Feb 2015**
+
 - Led conversion of desktop products into web-based and integrated enterprise solutions.
 - Converted ALSADEQ Desktop ERP into SKY SaaS web-based ERP.
 - Delivered School Management, Insurance Management, CRM, Call Center Management and E-Manufacturing ERP capabilities.
 
 ### Lead Software Engineer — SAS, Kuwait
 **Sep 2008 – Sep 2013**
+
 - Delivered enterprise systems using VB.NET, C++, Java, ASP, MSSQL, MySQL and WordPress.
 - Built telecommunication billing, HRM, accounting, GPS, transportation and project-management solutions.
 - Implemented SharePoint, Primavera and document-management integrations.
@@ -69,15 +75,18 @@ C# | .NET | .NET Core | Blazor | Entity Framework | REST APIs | Microservices | 
 
 ### Senior Software Engineer — SAS, Kuwait
 **Jun 2005 – Aug 2008**
+
 - Built accounting, stock management, sales, purchasing, POS, hospital, HR and learning solutions.
 - Worked with VB6, MS Access, MSSQL, Sybase and FoxPro.
 
 ### Junior Software Engineer — SAS, Cairo, Egypt
 **Apr 2003 – May 2005**
+
 - Developed business applications using VB, C++ and MS Access.
 
 ### Junior Software Engineer — Afaq Information Technology, Cairo, Egypt
 **Sep 2001 – Mar 2003**
+
 - Developed software using C++, VB and FoxPro.
 
 ## Key Enterprise Projects
@@ -90,8 +99,7 @@ C# | .NET | .NET Core | Blazor | Entity Framework | REST APIs | Microservices | 
 
 ## Education
 
-- Mansoura University — Master of Computer Applications / Computer and Information Sciences and Support Services, 2002–2004.
-- Tanta University — Bachelor of Engineering, Computer Engineering and Automatic Control, 1999–2000.
+- Bachelor of Engineering – Electrical Engineering, Computer Engineering and Automatic Control, Tanta University, Egypt, 2000.
 
 ## Certifications
 

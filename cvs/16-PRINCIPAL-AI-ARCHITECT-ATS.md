@@ -1,6 +1,6 @@
 # Mostafa A. ElNagar
 **Principal AI Architect | Agentic AI, Enterprise RAG & Intelligent Automation**  
-Kuwait  
+Alexandria, Egypt  
 Email: m.nagar@wytsky.com  
 Mobile: +965 90907209 | +965 50510300  
 LinkedIn: https://www.linkedin.com/in/mostafa-a-elnagar/
@@ -75,8 +75,7 @@ Python, PyTorch, Hugging Face, LLMs, C#, .NET Core, REST APIs, SQL Server, Docke
 
 ## Education
 
-- Mansoura University | Master of Computer Applications, 2002–2004
-- Tanta University | Bachelor of Engineering, Computer Engineering and Automatic Control, 1999–2000
+- Bachelor of Engineering – Electrical Engineering, Computer Engineering and Automatic Control, Tanta University, Egypt, 2000.
 
 ## Languages
 

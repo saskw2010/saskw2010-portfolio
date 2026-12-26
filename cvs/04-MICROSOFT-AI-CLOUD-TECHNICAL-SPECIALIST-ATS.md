@@ -1,6 +1,6 @@
 # Mostafa A. ElNagar
 **AI, Cloud & Enterprise Solutions Technical Specialist | Applied AI, AWS/Azure & Enterprise Systems**  
-Kuwait  
+Alexandria, Egypt  
 Email: m.nagar@wytsky.com  
 Mobile: +965 90907209 | +965 50510300  
 LinkedIn: https://www.linkedin.com/in/mostafa-a-elnagar/
@@ -108,8 +108,7 @@ Senior Technical Specialist and Enterprise Solutions Architect with 20+ years of
 
 ## Education
 
-- **Mansoura University** — Master of Computer Applications (MCA) / Computer Science, 2002–2004.
-- **Tanta University** — Bachelor of Engineering, Computer Engineering & Automatic Control, 1999–1920.
+- Bachelor of Engineering – Electrical Engineering, Computer Engineering and Automatic Control, Tanta University, Egypt, 2000.
 - **Postgraduate Data Science Studies** — Python, EDA, Machine Learning, Deep Learning & Neural Networks.
 
 ## Certifications

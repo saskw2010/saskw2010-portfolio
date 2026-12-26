@@ -1,6 +1,6 @@
 # Mostafa A. ElNagar
 **Engineering & Platform Leader | Enterprise Architecture | Product Engineering | Cloud & AI Modernization**  
-Kuwait  
+Alexandria, Egypt  
 Email: m.nagar@wytsky.com  
 Mobile: +965 90907209 | +965 50510300  
 LinkedIn: https://www.linkedin.com/in/mostafa-a-elnagar/
@@ -26,6 +26,7 @@ Technical Leadership | Engineering Management | Product Engineering | Platform A
 
 ### Product Development Engineering Manager — WytSky Clouding Solutions / wytskyai, Kuwait
 **Mar 2017 – Present**
+
 - Leads product and platform engineering for SKY ERP / SKY365 and related enterprise solutions.
 - Guides architecture across .NET Core, Blazor, JavaScript frameworks, microservices, MSSQL, reporting, integration and cloud-oriented delivery.
 - Drives modernization from traditional enterprise applications toward AI-assisted, RAG and agentic platform capabilities.
@@ -34,22 +35,26 @@ Technical Leadership | Engineering Management | Product Engineering | Platform A
 
 ### Senior Development Manager — iSecureMind, Kuwait
 **Dec 2022 – Present**
+
 - Leads software-development teams and complex project delivery.
 - Provides project management, technical oversight and strategic planning.
 - Builds alignment between engineering work, delivery commitments and business goals.
 
 ### Lead Software Development Engineer — Quantum IT Services, Kuwait
 **Feb 2021 – Jul 2024**
+
 - Led/participated in enterprise architecture and development across C#, Blazor, Angular, React, .NET microservices and MSSQL.
 - Delivered SAP S/4HANA, Oracle and hybrid multi-solution integrations.
 - Contributed to mobile, UI/UX and automation initiatives within collaborative engineering teams.
 
 ### Business Owner & CEO — Friends Gardens for Agricultural & Development, Egypt
 **Dec 2018 – Present**
+
 - Founded and leads an agricultural-development initiative with a food-security mission.
 
 ### Senior Director of Software Engineering — WytSky Clouding Solutions, Kuwait
 **Mar 2015 – Feb 2017**
+
 - Led 17 company product releases and supported debugging, feedback implementation and market-readiness activities.
 - Supervised software engineering teams and managers with continuous performance feedback.
 - Existing career evidence reports a 140% increase in employee productivity following performance-management initiatives.
@@ -60,27 +65,32 @@ Technical Leadership | Engineering Management | Product Engineering | Platform A
 
 ### Senior Software Engineer Team Lead — WytSky Clouding Solutions, Kuwait
 **Oct 2013 – Feb 2015**
+
 - Led transformation of desktop products into web-based and integrated enterprise solutions.
 - Directed conversion of ALSADEQ Desktop ERP into SKY SaaS web ERP.
 - Expanded platform capabilities across school management, insurance, CRM, call center and e-manufacturing.
 
 ### Lead Software Engineer — SAS, Kuwait
 **Sep 2008 – Sep 2013**
+
 - Led solution architecture, system design and team delivery for telecom billing, HRM, accounting, GPS, transportation and project-management systems.
 - Delivered SharePoint, Primavera and document-management integrations.
 - Worked across VB.NET, C++, Java, ASP, MSSQL, MySQL and WordPress.
 
 ### Senior Software Engineer — SAS, Kuwait
 **Jun 2005 – Aug 2008**
+
 - Delivered accounting, stock, sales, purchasing, POS, hospital, HR and learning solutions.
 - Worked with VB6, MS Access, MSSQL, Sybase, FoxPro and multimedia technologies.
 
 ### Junior Software Engineer — SAS, Cairo, Egypt
 **Apr 2003 – May 2005**
+
 - Developed business applications using VB, C++ and MS Access.
 
 ### Junior Software Engineer — Afaq Information Technology, Cairo, Egypt
 **Sep 2001 – Mar 2003**
+
 - Developed software using C++, VB and FoxPro.
 
 ## Platform & Transformation Highlights
@@ -93,8 +103,7 @@ Technical Leadership | Engineering Management | Product Engineering | Platform A
 
 ## Education
 
-- Mansoura University — Master of Computer Applications / Computer and Information Sciences and Support Services, 2002–2004.
-- Tanta University — Bachelor of Engineering, Computer Engineering and Automatic Control, 1999–2000.
+- Bachelor of Engineering – Electrical Engineering, Computer Engineering and Automatic Control, Tanta University, Egypt, 2000.
 
 ## Certifications
 

@@ -2,7 +2,7 @@
 
 **Target Role: Factory Manager — Electronics Assembly & Smart Devices**
 
-Kuwait | Email: m.nagar@wytsky.com | Mobile: +965 90907209 / +965 50510300
+Alexandria, Egypt | Email: m.nagar@wytsky.com | Mobile: +965 90907209 / +965 50510300
 
 LinkedIn: https://www.linkedin.com/in/mostafa-a-elnagar/
 
@@ -109,8 +109,7 @@ Engineering Leadership | Product Delivery | ERP Business Processes | Inventory S
 
 ## Education
 
-- Mansoura University — Master of Computer Applications / Computer and Information Sciences and Support Services, 2002–2004.
-- Tanta University — Bachelor of Engineering, Computer Engineering and Automatic Control, 1999–2000.
+- Bachelor of Engineering – Electrical Engineering, Computer Engineering and Automatic Control, Tanta University, Egypt, 2000.
 
 - Tanta University — Electrical, Electronics and Communications Engineering studies, 1995–1998.
 

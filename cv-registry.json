@@ -1,0 +1,462 @@
+[
+  {
+    "id": "01",
+    "job_title": "Master Career Facts",
+    "target_role": "Master Career Facts | Career reference",
+    "cv_file_path": "cvs/01-MASTER-CAREER-FACTS-v2.html",
+    "pdf_download_path": "cvs/01-MASTER-CAREER-FACTS-v2.pdf",
+    "source": "cvs/01-MASTER-CAREER-FACTS-v2.md",
+    "specialization": "Career reference",
+    "related_skills": [
+      "Enterprise technology",
+      "ERP",
+      "AI",
+      "Cloud"
+    ],
+    "last_updated": "2026-12-26",
+    "ats_keywords": [
+      "Master Career Facts",
+      "Career reference",
+      "Enterprise technology",
+      "ERP",
+      "AI",
+      "Cloud"
+    ],
+    "language": "en",
+    "kind": "reference"
+  },
+  {
+    "id": "02",
+    "job_title": "Principal Enterprise Solution Architect",
+    "target_role": "Principal Enterprise Solution Architect | Enterprise architecture",
+    "cv_file_path": "cvs/02-PRINCIPAL-ENTERPRISE-SOLUTION-ARCHITECT-ATS.html",
+    "pdf_download_path": "cvs/02-PRINCIPAL-ENTERPRISE-SOLUTION-ARCHITECT-ATS.pdf",
+    "source": "cvs/02-PRINCIPAL-ENTERPRISE-SOLUTION-ARCHITECT-ATS.md",
+    "specialization": "Enterprise architecture",
+    "related_skills": [
+      "ERP",
+      "SAP S/4HANA",
+      "Oracle",
+      ".NET",
+      "Integration"
+    ],
+    "last_updated": "2026-12-26",
+    "ats_keywords": [
+      "Principal Enterprise Solution Architect",
+      "Enterprise architecture",
+      "ERP",
+      "SAP S/4HANA",
+      "Oracle",
+      ".NET",
+      "Integration"
+    ],
+    "language": "en",
+    "kind": "cv"
+  },
+  {
+    "id": "03",
+    "job_title": "Principal AI & Data Solutions Architect",
+    "target_role": "Principal AI & Data Solutions Architect | AI and data architecture",
+    "cv_file_path": "cvs/03-PRINCIPAL-AI-DATA-SOLUTIONS-ARCHITECT-ATS.html",
+    "pdf_download_path": "cvs/03-PRINCIPAL-AI-DATA-SOLUTIONS-ARCHITECT-ATS.pdf",
+    "source": "cvs/03-PRINCIPAL-AI-DATA-SOLUTIONS-ARCHITECT-ATS.md",
+    "specialization": "AI and data architecture",
+    "related_skills": [
+      "LLMs",
+      "RAG",
+      "PyTorch",
+      "OCR",
+      "Power BI"
+    ],
+    "last_updated": "2026-12-26",
+    "ats_keywords": [
+      "Principal AI & Data Solutions Architect",
+      "AI and data architecture",
+      "LLMs",
+      "RAG",
+      "PyTorch",
+      "OCR",
+      "Power BI"
+    ],
+    "language": "en",
+    "kind": "cv"
+  },
+  {
+    "id": "04",
+    "job_title": "AI & Cloud Technical Specialist",
+    "target_role": "AI & Cloud Technical Specialist | Cloud and AI solutions",
+    "cv_file_path": "cvs/04-MICROSOFT-AI-CLOUD-TECHNICAL-SPECIALIST-ATS.html",
+    "pdf_download_path": "cvs/04-MICROSOFT-AI-CLOUD-TECHNICAL-SPECIALIST-ATS.pdf",
+    "source": "cvs/04-MICROSOFT-AI-CLOUD-TECHNICAL-SPECIALIST-ATS.md",
+    "specialization": "Cloud and AI solutions",
+    "related_skills": [
+      "Azure",
+      "AWS",
+      "GCP",
+      "AI",
+      "Microservices"
+    ],
+    "last_updated": "2026-12-26",
+    "ats_keywords": [
+      "AI & Cloud Technical Specialist",
+      "Cloud and AI solutions",
+      "Azure",
+      "AWS",
+      "GCP",
+      "AI",
+      "Microservices"
+    ],
+    "language": "en",
+    "kind": "cv"
+  },
+  {
+    "id": "05",
+    "job_title": "Engineering & Platform Leadership",
+    "target_role": "Engineering & Platform Leadership | Engineering management",
+    "cv_file_path": "cvs/05-ENGINEERING-PLATFORM-LEADERSHIP-ATS.html",
+    "pdf_download_path": "cvs/05-ENGINEERING-PLATFORM-LEADERSHIP-ATS.pdf",
+    "source": "cvs/05-ENGINEERING-PLATFORM-LEADERSHIP-ATS.md",
+    "specialization": "Engineering management",
+    "related_skills": [
+      "Team leadership",
+      "Release management",
+      "SaaS",
+      "Product strategy"
+    ],
+    "last_updated": "2026-12-26",
+    "ats_keywords": [
+      "Engineering & Platform Leadership",
+      "Engineering management",
+      "Team leadership",
+      "Release management",
+      "SaaS",
+      "Product strategy"
+    ],
+    "language": "en",
+    "kind": "cv"
+  },
+  {
+    "id": "07",
+    "job_title": "Digital Transformation & AI Director",
+    "target_role": "Digital Transformation & AI Director | Industrial digital transformation",
+    "cv_file_path": "cvs/07-INDUSTRIAL-DIGITAL-AI-TRANSFORMATION-DIRECTOR-ATS.html",
+    "pdf_download_path": "cvs/07-INDUSTRIAL-DIGITAL-AI-TRANSFORMATION-DIRECTOR-ATS.pdf",
+    "source": "cvs/07-INDUSTRIAL-DIGITAL-AI-TRANSFORMATION-DIRECTOR-ATS.md",
+    "specialization": "Industrial digital transformation",
+    "related_skills": [
+      "Industrial ERP",
+      "Warehousing",
+      "Automation",
+      "AI"
+    ],
+    "last_updated": "2026-12-26",
+    "ats_keywords": [
+      "Digital Transformation & AI Director",
+      "Industrial digital transformation",
+      "Industrial ERP",
+      "Warehousing",
+      "Automation",
+      "AI"
+    ],
+    "language": "en",
+    "kind": "cv"
+  },
+  {
+    "id": "08",
+    "job_title": "Technical Solutions Director",
+    "target_role": "Technical Solutions Director | Warehouse automation",
+    "cv_file_path": "cvs/08-AUTOMATION-WAREHOUSE-TECHNICAL-SOLUTIONS-DIRECTOR-ATS.html",
+    "pdf_download_path": "cvs/08-AUTOMATION-WAREHOUSE-TECHNICAL-SOLUTIONS-DIRECTOR-ATS.pdf",
+    "source": "cvs/08-AUTOMATION-WAREHOUSE-TECHNICAL-SOLUTIONS-DIRECTOR-ATS.md",
+    "specialization": "Warehouse automation",
+    "related_skills": [
+      "Fulfillment",
+      "Salogi",
+      "Integration",
+      "REST APIs"
+    ],
+    "last_updated": "2026-12-26",
+    "ats_keywords": [
+      "Technical Solutions Director",
+      "Warehouse automation",
+      "Fulfillment",
+      "Salogi",
+      "Integration",
+      "REST APIs"
+    ],
+    "language": "en",
+    "kind": "cv"
+  },
+  {
+    "id": "09",
+    "job_title": "General Manager",
+    "target_role": "General Manager | Technology solutions and smart products",
+    "cv_file_path": "cvs/09-TECHNOLOGY-SMART-PRODUCTS-GENERAL-MANAGER-ATS.html",
+    "pdf_download_path": "cvs/09-TECHNOLOGY-SMART-PRODUCTS-GENERAL-MANAGER-ATS.pdf",
+    "source": "cvs/09-TECHNOLOGY-SMART-PRODUCTS-GENERAL-MANAGER-ATS.md",
+    "specialization": "Technology solutions and smart products",
+    "related_skills": [
+      "Product strategy",
+      "CRM",
+      "Sales",
+      "Engineering leadership"
+    ],
+    "last_updated": "2026-12-26",
+    "ats_keywords": [
+      "General Manager",
+      "Technology solutions and smart products",
+      "Product strategy",
+      "CRM",
+      "Sales",
+      "Engineering leadership"
+    ],
+    "language": "en",
+    "kind": "cv"
+  },
+  {
+    "id": "10",
+    "job_title": "Electronics Assembly Factory Manager",
+    "target_role": "Electronics Assembly Factory Manager | Electronics and smart devices transition",
+    "cv_file_path": "cvs/10-ELECTRONICS-SMART-DEVICES-FACTORY-MANAGER-ATS.html",
+    "pdf_download_path": "cvs/10-ELECTRONICS-SMART-DEVICES-FACTORY-MANAGER-ATS.pdf",
+    "source": "cvs/10-ELECTRONICS-SMART-DEVICES-FACTORY-MANAGER-ATS.md",
+    "specialization": "Electronics and smart devices transition",
+    "related_skills": [
+      "Inventory",
+      "ERP",
+      "Team leadership",
+      "Reporting"
+    ],
+    "last_updated": "2026-12-26",
+    "ats_keywords": [
+      "Electronics Assembly Factory Manager",
+      "Electronics and smart devices transition",
+      "Inventory",
+      "ERP",
+      "Team leadership",
+      "Reporting"
+    ],
+    "language": "en",
+    "kind": "cv"
+  },
+  {
+    "id": "11",
+    "job_title": "Electrical Products Factory Manager",
+    "target_role": "Electrical Products Factory Manager | Electrical manufacturing transition",
+    "cv_file_path": "cvs/11-ELECTRICAL-PRODUCTS-FACTORY-MANAGER-ATS.html",
+    "pdf_download_path": "cvs/11-ELECTRICAL-PRODUCTS-FACTORY-MANAGER-ATS.pdf",
+    "source": "cvs/11-ELECTRICAL-PRODUCTS-FACTORY-MANAGER-ATS.md",
+    "specialization": "Electrical manufacturing transition",
+    "related_skills": [
+      "Electrical engineering",
+      "ERP",
+      "Purchasing",
+      "Planning"
+    ],
+    "last_updated": "2026-12-26",
+    "ats_keywords": [
+      "Electrical Products Factory Manager",
+      "Electrical manufacturing transition",
+      "Electrical engineering",
+      "ERP",
+      "Purchasing",
+      "Planning"
+    ],
+    "language": "en",
+    "kind": "cv"
+  },
+  {
+    "id": "12",
+    "job_title": "DevSecOps & Platform Engineering Lead",
+    "target_role": "DevSecOps & Platform Engineering Lead | Platform engineering",
+    "cv_file_path": "cvs/12-DEVSECOPS-PLATFORM-ENGINEERING-LEAD-ATS.html",
+    "pdf_download_path": "cvs/12-DEVSECOPS-PLATFORM-ENGINEERING-LEAD-ATS.pdf",
+    "source": "cvs/12-DEVSECOPS-PLATFORM-ENGINEERING-LEAD-ATS.md",
+    "specialization": "Platform engineering",
+    "related_skills": [
+      "CI/CD",
+      "Azure",
+      "Docker",
+      "GitHub",
+      "GitLab",
+      "DevSecOps"
+    ],
+    "last_updated": "2026-12-26",
+    "ats_keywords": [
+      "DevSecOps & Platform Engineering Lead",
+      "Platform engineering",
+      "CI/CD",
+      "Azure",
+      "Docker",
+      "GitHub",
+      "GitLab",
+      "DevSecOps"
+    ],
+    "language": "en",
+    "kind": "cv"
+  },
+  {
+    "id": "15S",
+    "job_title": "AI & Enterprise Software Sales Engineer",
+    "target_role": "AI & Enterprise Software Sales Engineer | Software sales engineering",
+    "cv_file_path": "cvs/15-AI-ENTERPRISE-SALES-ENGINEER-ATS.html",
+    "pdf_download_path": "cvs/15-AI-ENTERPRISE-SALES-ENGINEER-ATS.pdf",
+    "source": "cvs/15-AI-ENTERPRISE-SALES-ENGINEER-ATS.md",
+    "specialization": "Software sales engineering",
+    "related_skills": [
+      "ERP",
+      "SaaS",
+      "Demonstrations",
+      "Negotiation",
+      "Proposals"
+    ],
+    "last_updated": "2026-12-26",
+    "ats_keywords": [
+      "AI & Enterprise Software Sales Engineer",
+      "Software sales engineering",
+      "ERP",
+      "SaaS",
+      "Demonstrations",
+      "Negotiation",
+      "Proposals"
+    ],
+    "language": "en",
+    "kind": "cv"
+  },
+  {
+    "id": "15",
+    "job_title": "Senior AI Engineer – Conversational AI",
+    "target_role": "Senior AI Engineer – Conversational AI | Voice applications",
+    "cv_file_path": "cvs/15-SENIOR-AI-ENGINEER-CONVERSATIONAL-AI-ATS.html",
+    "pdf_download_path": "cvs/15-SENIOR-AI-ENGINEER-CONVERSATIONAL-AI-ATS.pdf",
+    "source": "cvs/15-SENIOR-AI-ENGINEER-CONVERSATIONAL-AI-ATS.md",
+    "specialization": "Voice applications",
+    "related_skills": [
+      "Voice agents",
+      "CRM",
+      "LLMs",
+      "Appointment scheduling"
+    ],
+    "last_updated": "2026-12-26",
+    "ats_keywords": [
+      "Senior AI Engineer – Conversational AI",
+      "Voice applications",
+      "Voice agents",
+      "CRM",
+      "LLMs",
+      "Appointment scheduling"
+    ],
+    "language": "en",
+    "kind": "cv"
+  },
+  {
+    "id": "16",
+    "job_title": "Principal AI Architect",
+    "target_role": "Principal AI Architect | Enterprise RAG and intelligent automation",
+    "cv_file_path": "cvs/16-PRINCIPAL-AI-ARCHITECT-ATS.html",
+    "pdf_download_path": "cvs/16-PRINCIPAL-AI-ARCHITECT-ATS.pdf",
+    "source": "cvs/16-PRINCIPAL-AI-ARCHITECT-ATS.md",
+    "specialization": "Enterprise RAG and intelligent automation",
+    "related_skills": [
+      "Agentic AI",
+      "RAG",
+      "LLMs",
+      "Document AI",
+      "n8n"
+    ],
+    "last_updated": "2026-12-26",
+    "ats_keywords": [
+      "Principal AI Architect",
+      "Enterprise RAG and intelligent automation",
+      "Agentic AI",
+      "RAG",
+      "LLMs",
+      "Document AI",
+      "n8n"
+    ],
+    "language": "en",
+    "kind": "cv"
+  },
+  {
+    "id": "16P",
+    "job_title": "Principal AI Pre-Sales Solutions Architect",
+    "target_role": "Principal AI Pre-Sales Solutions Architect | AI pre-sales",
+    "cv_file_path": "cvs/16-PRINCIPAL-AI-PRE-SALES-SOLUTIONS-ARCHITECT-AR.html",
+    "pdf_download_path": "cvs/16-PRINCIPAL-AI-PRE-SALES-SOLUTIONS-ARCHITECT-AR.pdf",
+    "source": "cvs/16-PRINCIPAL-AI-PRE-SALES-SOLUTIONS-ARCHITECT-AR.md",
+    "specialization": "AI pre-sales",
+    "related_skills": [
+      "Solution design",
+      "Gap analysis",
+      "Technical proposals",
+      "ERP",
+      "ما قبل البيع"
+    ],
+    "last_updated": "2026-12-26",
+    "ats_keywords": [
+      "Principal AI Pre-Sales Solutions Architect",
+      "AI pre-sales",
+      "Solution design",
+      "Gap analysis",
+      "Technical proposals",
+      "ERP",
+      "ما قبل البيع"
+    ],
+    "language": "ar",
+    "kind": "cv"
+  },
+  {
+    "id": "18A",
+    "job_title": "Sales & Business Development Manager",
+    "target_role": "Sales & Business Development Manager | إدارة المبيعات وتطوير الأعمال",
+    "cv_file_path": "cvs/18-SALES-BUSINESS-DEVELOPMENT-MANAGER-AR.html",
+    "pdf_download_path": "cvs/18-SALES-BUSINESS-DEVELOPMENT-MANAGER-AR.pdf",
+    "source": "cvs/18-SALES-BUSINESS-DEVELOPMENT-MANAGER-AR.md",
+    "specialization": "إدارة المبيعات وتطوير الأعمال",
+    "related_skills": [
+      "مبيعات",
+      "مناقصات",
+      "نقليات",
+      "تحصيل",
+      "B2B"
+    ],
+    "last_updated": "2026-12-26",
+    "ats_keywords": [
+      "Sales & Business Development Manager",
+      "إدارة المبيعات وتطوير الأعمال",
+      "مبيعات",
+      "مناقصات",
+      "نقليات",
+      "تحصيل",
+      "B2B"
+    ],
+    "language": "ar",
+    "kind": "cv"
+  },
+  {
+    "id": "18",
+    "job_title": "Sales & Business Development Manager",
+    "target_role": "Sales & Business Development Manager | B2B contracting",
+    "cv_file_path": "cvs/18-SALES-BUSINESS-DEVELOPMENT-MANAGER.html",
+    "pdf_download_path": "cvs/18-SALES-BUSINESS-DEVELOPMENT-MANAGER.pdf",
+    "source": "cvs/18-SALES-BUSINESS-DEVELOPMENT-MANAGER.md",
+    "specialization": "B2B contracting",
+    "related_skills": [
+      "ERP sales",
+      "Transport",
+      "Collections",
+      "Tenders"
+    ],
+    "last_updated": "2026-12-26",
+    "ats_keywords": [
+      "Sales & Business Development Manager",
+      "B2B contracting",
+      "ERP sales",
+      "Transport",
+      "Collections",
+      "Tenders"
+    ],
+    "language": "en",
+    "kind": "cv"
+  }
+]
