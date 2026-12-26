@@ -73,7 +73,7 @@ s=s.replace("['15','16'].includes(id)?","cv[id]?")
 put(tracker,s)
 if '--pdf' in sys.argv:
  for e in out:
-  if '--short' in sys.argv and e['id'] not in ('09','15'):continue
+  if '--ids' in sys.argv and e['id'] not in sys.argv[sys.argv.index('--ids')+1:]:continue
   pdf=root/e['pdf_download_path']
   with tempfile.TemporaryDirectory(ignore_cleanup_errors=True) as d:
    temp=Path(d)/'out.pdf'

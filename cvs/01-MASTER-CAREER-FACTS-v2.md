@@ -174,3 +174,12 @@ Additional documented learning includes postgraduate Data Science study covering
 ## Evidence Rule
 
 This Master Career Facts document is the source of truth for derived CVs. Repository frequency metrics and untouched forks are not used as direct ATS marketing claims. Research/experimental evidence is not presented as production delivery unless separately supported by career evidence.
+
+## Sales and business development history
+
+The original English and Arabic sales CVs report the following roles alongside the engineering timeline. Confirm overlapping appointments before combining the two timelines.
+
+- Through 2013 | ERP sales in Egypt and Kuwait
+- 2014–2016 | Sales Representative, Boubyan Aggregates, Kuwait
+- 2017–2019 | Operations Development Manager, Al Maimouni Transport, Kuwait
+- 2020–present | Company Manager, WytSky Clouding Solutions, Kuwait
