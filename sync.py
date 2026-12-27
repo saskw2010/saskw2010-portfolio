@@ -27,8 +27,9 @@ Senior AI Engineer – Conversational AI|Voice applications|Voice agents,CRM,LLM
 Principal AI Architect|Enterprise RAG and intelligent automation|Agentic AI,RAG,LLMs,Document AI,n8n
 Principal AI Pre-Sales Solutions Architect|AI pre-sales|Solution design,Gap analysis,Technical proposals,ERP,ما قبل البيع
 Sales & Business Development Manager|إدارة المبيعات وتطوير الأعمال|مبيعات,مناقصات,نقليات,تحصيل,B2B
-Sales & Business Development Manager|B2B contracting|ERP sales,Transport,Collections,Tenders""".splitlines()
-keys='01 02 03 04 05 07 08 09 10 11 12 15S 15 16 16P 18A 18'.split()
+Sales & Business Development Manager|B2B contracting|ERP sales,Transport,Collections,Tenders
+Lead AI Forward Deployed Engineer (FDE)|Customer-facing AI engineering and enterprise delivery|Agentic AI,LLMs,RAG,Enterprise integration,Python,C#,TypeScript,REST APIs,Azure,CI/CD,Model evaluation,Technical consulting""".splitlines()
+keys='01 02 03 04 05 07 08 09 10 11 12 15S 15 16 16P 18A 18 19'.split()
 paths=sorted(p for p in C.glob('*.md') if p.name[:2] not in ['06','13','14'])
 assert len(paths)==len(keys)
 from validate import guard
@@ -53,6 +54,7 @@ for p,key,meta in zip(paths,keys,roles):
  lang='ar" dir="rtl' if ar else 'en'
  printcss='@media print{nav{display:none!important}body{padding:0;margin:0;max-width:none}h1,h2,h3, h3+p{break-after:avoid}li{break-inside:avoid}p,li{orphans:2;widows:2}}'
  if key in ['09','15']:printcss+='@media print{body{line-height:1.32}h2{margin-top:10px}p{margin:4px 0 7px}}'
+ if key=='19':printcss+='@media print{body{font:11pt/1.32 Arial}h2{margin-top:12px}h2:nth-of-type(4){break-before:page;margin-top:0}p,ul{margin:.35em 0}}'
  put(h,f'<!doctype html><html lang="{lang}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Mostafa A. ElNagar | {html.escape(title)}</title><style>{css}</style><style>{printcss}</style></head><body>{nav}\n{body}</body></html>\n')
  entry=dict(id=key,job_title=title,target_role=title+' | '+spec,cv_file_path='cvs/'+h.name,pdf_download_path='cvs/'+p.stem+'.pdf',source='cvs/'+p.name,specialization=spec,related_skills=skills.split(','),last_updated=str(datetime.date.today()),ats_keywords=[title,spec]+skills.split(','),language='ar' if ar else 'en',kind='reference' if key=='01' else 'cv')
  out.append(entry)

@@ -458,5 +458,47 @@
     ],
     "language": "en",
     "kind": "cv"
+  },
+  {
+    "id": "19",
+    "job_title": "Lead AI Forward Deployed Engineer (FDE)",
+    "target_role": "Lead AI Forward Deployed Engineer (FDE) | Customer-facing AI engineering and enterprise delivery",
+    "cv_file_path": "cvs/19-LEAD-AI-FORWARD-DEPLOYED-ENGINEER-ATS.html",
+    "pdf_download_path": "cvs/19-LEAD-AI-FORWARD-DEPLOYED-ENGINEER-ATS.pdf",
+    "source": "cvs/19-LEAD-AI-FORWARD-DEPLOYED-ENGINEER-ATS.md",
+    "specialization": "Customer-facing AI engineering and enterprise delivery",
+    "related_skills": [
+      "Agentic AI",
+      "LLMs",
+      "RAG",
+      "Enterprise integration",
+      "Python",
+      "C#",
+      "TypeScript",
+      "REST APIs",
+      "Azure",
+      "CI/CD",
+      "Model evaluation",
+      "Technical consulting"
+    ],
+    "last_updated": "2026-12-27",
+    "ats_keywords": [
+      "Lead AI Forward Deployed Engineer (FDE)",
+      "Customer-facing AI engineering and enterprise delivery",
+      "Agentic AI",
+      "LLMs",
+      "RAG",
+      "Enterprise integration",
+      "Python",
+      "C#",
+      "TypeScript",
+      "REST APIs",
+      "Azure",
+      "CI/CD",
+      "Model evaluation",
+      "Technical consulting"
+    ],
+    "language": "en",
+    "kind": "cv"
   }
 ]
